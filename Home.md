@@ -10,3 +10,15 @@
 - Send out notification to the team before merging into [master](https://github.com/josephryan/sowhat) using a [pull request](https://help.github.com/articles/using-pull-requests/). Allow at least 24 hours for a response.
 - At release, merge [Development](https://github.com/josephryan/sowhat/tree/Development) into [master](https://github.com/josephryan/sowhat).
 
+## Useful commands for making new branches
+<pre>
+git clone https://github.com/josephryan/sowhat
+git checkout -b issue-28
+git branch
+# make changes, git add, git commit, etc.
+git push origin issue-28
+</pre>
+
+## Testing subroutines
+_hasn't been merged into master yet_ 
+<pre>perl t/test_subs.pl sowhat extras</pre>
